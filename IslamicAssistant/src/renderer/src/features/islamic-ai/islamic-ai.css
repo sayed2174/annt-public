@@ -1,0 +1,704 @@
+/**
+ * 🕌 Islamic AI Assistant — Styles
+ * Arabic RTL typography, Islamic green/gold palette, elegant UI
+ */
+
+/* ── Arabic Font Import (loaded via Google Fonts CDN) ──────────────────────── */
+@import url('https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Noto+Naskh+Arabic:wght@400;500;600;700&display=swap');
+
+/* ── CSS Variables (Islamic palette) ───────────────────────────────────────── */
+:root {
+  --islamic-green:        #15803d;
+  --islamic-green-light:  #22c55e;
+  --islamic-green-muted:  rgba(21, 128, 61, 0.12);
+  --islamic-gold:         #b45309;
+  --islamic-gold-light:   #f59e0b;
+  --islamic-gold-muted:   rgba(180, 83, 9, 0.12);
+  --islamic-teal:         #0d9488;
+  --islamic-teal-muted:   rgba(13, 148, 136, 0.12);
+  --islamic-gradient:     linear-gradient(135deg, #15803d 0%, #0d9488 100%);
+  --arabic-font:          'Amiri', 'Noto Naskh Arabic', serif;
+}
+
+/* ── Panel Shell ────────────────────────────────────────────────────────────── */
+.islamic-ai-panel {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background: var(--panel-bg);
+  border-left: 1px solid var(--border);
+  min-height: 0;
+  overflow: hidden;
+}
+
+.islamic-ai-panel__header {
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+  background: var(--bg-secondary);
+}
+
+.islamic-ai-panel__title {
+  font-weight: 700;
+  font-size: 12px;
+  letter-spacing: 0.8px;
+  color: var(--text-primary);
+  text-transform: uppercase;
+  flex: 1;
+}
+
+.islamic-ai-panel__icon {
+  width: 26px;
+  height: 26px;
+  background: var(--islamic-green-muted);
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--islamic-green);
+  flex-shrink: 0;
+}
+
+.islamic-ai-panel__body {
+  flex: 1;
+  overflow-y: auto;
+  padding: 14px 14px 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-height: 0;
+}
+
+/* ── Launch Button ──────────────────────────────────────────────────────────── */
+.islamic-launch-btn {
+  width: 100%;
+  background: var(--islamic-gradient);
+  color: #ffffff;
+  border: none;
+  border-radius: var(--radius-md);
+  padding: 11px 14px;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  letter-spacing: 0.5px;
+  transition: opacity 0.15s ease, transform 0.1s ease;
+  flex-shrink: 0;
+}
+.islamic-launch-btn:hover { opacity: 0.9; transform: translateY(-1px); }
+.islamic-launch-btn:active { transform: translateY(0); }
+
+/* ── Form Label ──────────────────────────────────────────────────────────────── */
+.islamic-label {
+  font-size: 10px;
+  font-weight: 700;
+  color: var(--text-secondary);
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+  display: block;
+  margin-bottom: 5px;
+}
+
+.islamic-select {
+  width: 100%;
+  background: var(--bg-input);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 6px 10px;
+  font-size: 12px;
+  color: var(--text-primary);
+  outline: none;
+  font-family: inherit;
+  transition: border-color 0.15s;
+  cursor: pointer;
+}
+.islamic-select:focus { border-color: var(--islamic-green); }
+
+/* ── Info Card ───────────────────────────────────────────────────────────────── */
+.islamic-info-card {
+  background: var(--bg-secondary);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 11px 12px;
+  flex-shrink: 0;
+}
+.islamic-info-card__title {
+  font-size: 10px;
+  font-weight: 700;
+  color: var(--text-tertiary);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 8px;
+}
+.islamic-info-card__row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 11.5px;
+  margin-bottom: 4px;
+  color: var(--text-secondary);
+}
+.islamic-info-card__row:last-child { margin-bottom: 0; }
+.islamic-info-card__value {
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+/* ── Status Badge ────────────────────────────────────────────────────────────── */
+.islamic-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 10px;
+  font-weight: 600;
+  padding: 2px 8px;
+  border-radius: 20px;
+}
+.islamic-badge--green {
+  background: var(--islamic-green-muted);
+  color: var(--islamic-green);
+}
+.islamic-badge--gold {
+  background: var(--islamic-gold-muted);
+  color: var(--islamic-gold);
+}
+.islamic-badge--teal {
+  background: var(--islamic-teal-muted);
+  color: var(--islamic-teal);
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   STUDIO LAYOUT
+──────────────────────────────────────────────────────────────────────────── */
+
+.islamic-studio {
+  display: flex;
+  height: 100%;
+  background: var(--bg-primary);
+  overflow: hidden;
+  font-family: inherit;
+}
+
+/* Left: Topic Navigator */
+.islamic-studio__nav {
+  width: 200px;
+  flex-shrink: 0;
+  border-right: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: var(--bg-secondary);
+}
+
+/* Centre: Chat */
+.islamic-studio__chat {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  min-width: 0;
+}
+
+/* Right: Reference Panel */
+.islamic-studio__refs {
+  width: 300px;
+  flex-shrink: 0;
+  border-left: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: var(--bg-secondary);
+}
+
+/* ── Topic Navigator ─────────────────────────────────────────────────────────── */
+
+.topic-nav__header {
+  padding: 10px 12px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.7px;
+  text-transform: uppercase;
+  color: var(--text-tertiary);
+  border-bottom: 1px solid var(--border);
+  flex-shrink: 0;
+}
+
+.topic-nav__body {
+  flex: 1;
+  overflow-y: auto;
+  padding: 6px 0;
+}
+
+.topic-nav__item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 12px;
+  cursor: pointer;
+  font-size: 12px;
+  color: var(--text-secondary);
+  border-radius: 0;
+  transition: background 0.1s, color 0.1s;
+  border-left: 2px solid transparent;
+}
+.topic-nav__item:hover {
+  background: var(--bg-hover);
+  color: var(--text-primary);
+}
+.topic-nav__item--active {
+  background: var(--islamic-green-muted);
+  color: var(--islamic-green);
+  border-left-color: var(--islamic-green);
+  font-weight: 600;
+}
+
+.topic-nav__icon {
+  font-size: 14px;
+  width: 18px;
+  text-align: center;
+  flex-shrink: 0;
+}
+
+.topic-nav__starters {
+  padding: 6px 0;
+  border-top: 1px solid var(--border);
+}
+.topic-nav__starter {
+  padding: 6px 12px 6px 32px;
+  font-size: 11px;
+  color: var(--text-tertiary);
+  cursor: pointer;
+  transition: background 0.1s, color 0.1s;
+  line-height: 1.4;
+}
+.topic-nav__starter:hover {
+  background: var(--bg-hover);
+  color: var(--text-secondary);
+}
+
+/* ── Chat Area ───────────────────────────────────────────────────────────────── */
+
+.islamic-chat__header {
+  padding: 10px 16px;
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+  background: var(--bg-secondary);
+}
+
+.islamic-chat__title {
+  font-weight: 600;
+  font-size: 13px;
+  color: var(--text-primary);
+  flex: 1;
+}
+
+.islamic-chat__messages {
+  flex: 1;
+  overflow-y: auto;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.islamic-chat__empty {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 32px;
+  text-align: center;
+  color: var(--text-tertiary);
+}
+
+.islamic-chat__empty-icon {
+  font-size: 40px;
+  opacity: 0.5;
+}
+
+.islamic-chat__empty-title {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+.islamic-chat__empty-desc {
+  font-size: 12px;
+  max-width: 300px;
+  line-height: 1.6;
+  opacity: 0.75;
+}
+
+/* Message bubbles */
+.islamic-msg {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  max-width: 100%;
+}
+
+.islamic-msg--user {
+  align-items: flex-end;
+}
+.islamic-msg--user .islamic-msg__bubble {
+  background: var(--islamic-green-muted);
+  border: 1px solid rgba(21, 128, 61, 0.25);
+  border-radius: 12px 12px 2px 12px;
+  color: var(--text-primary);
+  max-width: 80%;
+  align-self: flex-end;
+}
+
+.islamic-msg--assistant .islamic-msg__bubble {
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  border-radius: 12px 12px 12px 2px;
+  color: var(--text-primary);
+  max-width: 100%;
+}
+
+.islamic-msg__bubble {
+  padding: 10px 14px;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.islamic-msg__meta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 10px;
+  color: var(--text-tertiary);
+  padding: 0 4px;
+}
+
+/* Inline citation chips */
+.islamic-cite-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  font-size: 10px;
+  font-weight: 600;
+  padding: 1px 6px;
+  border-radius: 4px;
+  background: var(--islamic-gold-muted);
+  color: var(--islamic-gold);
+  cursor: pointer;
+  transition: background 0.1s;
+  vertical-align: middle;
+  margin: 0 2px;
+}
+.islamic-cite-chip:hover { background: rgba(180, 83, 9, 0.22); }
+.islamic-cite-chip--quran {
+  background: var(--islamic-green-muted);
+  color: var(--islamic-green);
+}
+.islamic-cite-chip--quran:hover { background: rgba(21, 128, 61, 0.22); }
+
+/* Streaming cursor */
+.islamic-stream-cursor {
+  display: inline-block;
+  width: 2px;
+  height: 14px;
+  background: var(--islamic-green);
+  border-radius: 1px;
+  margin-left: 2px;
+  animation: islamicBlink 0.8s steps(1) infinite;
+  vertical-align: middle;
+}
+@keyframes islamicBlink { 0%, 100% { opacity: 1; } 50% { opacity: 0; } }
+
+/* Chat input */
+.islamic-chat__input-area {
+  border-top: 1px solid var(--border);
+  padding: 12px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex-shrink: 0;
+  background: var(--bg-secondary);
+}
+
+.islamic-chat__input-row {
+  display: flex;
+  gap: 8px;
+  align-items: flex-end;
+}
+
+.islamic-chat__input {
+  flex: 1;
+  background: var(--bg-input);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 8px 12px;
+  font-size: 13px;
+  color: var(--text-primary);
+  outline: none;
+  resize: none;
+  font-family: inherit;
+  line-height: 1.5;
+  min-height: 40px;
+  max-height: 120px;
+  transition: border-color 0.15s;
+}
+.islamic-chat__input:focus { border-color: var(--islamic-green); }
+.islamic-chat__input::placeholder { color: var(--text-tertiary); }
+
+.islamic-chat__send-btn {
+  width: 38px;
+  height: 38px;
+  background: var(--islamic-green);
+  border: none;
+  border-radius: var(--radius-md);
+  color: #fff;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: background 0.15s, transform 0.1s;
+}
+.islamic-chat__send-btn:hover { background: var(--islamic-green-light); }
+.islamic-chat__send-btn:active { transform: scale(0.95); }
+.islamic-chat__send-btn:disabled { opacity: 0.4; cursor: not-allowed; transform: none; }
+
+/* ── Reference Cards ─────────────────────────────────────────────────────────── */
+
+.ref-panel__header {
+  padding: 10px 14px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.7px;
+  text-transform: uppercase;
+  color: var(--text-tertiary);
+  border-bottom: 1px solid var(--border);
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.ref-panel__body {
+  flex: 1;
+  overflow-y: auto;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.ref-card {
+  border-radius: 8px;
+  padding: 12px 14px;
+  border: 1px solid;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.ref-card--quran {
+  background: var(--islamic-green-muted);
+  border-color: rgba(21, 128, 61, 0.3);
+}
+.ref-card--hadith {
+  background: var(--islamic-gold-muted);
+  border-color: rgba(180, 83, 9, 0.3);
+}
+.ref-card--scholar {
+  background: var(--islamic-teal-muted);
+  border-color: rgba(13, 148, 136, 0.3);
+}
+
+.ref-card__type {
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+}
+.ref-card--quran  .ref-card__type { color: var(--islamic-green); }
+.ref-card--hadith .ref-card__type { color: var(--islamic-gold); }
+.ref-card--scholar .ref-card__type { color: var(--islamic-teal); }
+
+.ref-card__arabic {
+  font-family: var(--arabic-font);
+  font-size: 18px;
+  line-height: 2;
+  direction: rtl;
+  text-align: right;
+  color: var(--text-primary);
+  padding: 6px 0;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.ref-card__translation {
+  font-size: 12px;
+  line-height: 1.65;
+  color: var(--text-secondary);
+  font-style: italic;
+}
+
+.ref-card__source {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.ref-card__source-name {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.ref-card__grade {
+  font-size: 10px;
+  font-weight: 700;
+  padding: 2px 7px;
+  border-radius: 10px;
+}
+.ref-card__grade--sahih  { background: var(--islamic-green-muted); color: var(--islamic-green); }
+.ref-card__grade--hasan  { background: var(--islamic-gold-muted);  color: var(--islamic-gold); }
+.ref-card__grade--daif   { background: rgba(239, 68, 68, 0.12);    color: #dc2626; }
+
+.ref-card__link {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 10px;
+  color: var(--accent);
+  text-decoration: none;
+  font-weight: 600;
+  transition: opacity 0.1s;
+}
+.ref-card__link:hover { opacity: 0.75; }
+
+/* ── Prayer Times Widget ─────────────────────────────────────────────────────── */
+
+.prayer-widget {
+  background: var(--bg-secondary);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 12px;
+  flex-shrink: 0;
+}
+
+.prayer-widget__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.prayer-widget__title {
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  color: var(--text-tertiary);
+}
+
+.prayer-widget__hijri {
+  font-size: 10px;
+  color: var(--islamic-gold);
+  font-weight: 600;
+}
+
+.prayer-widget__times {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4px 8px;
+}
+
+.prayer-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 3px 0;
+}
+
+.prayer-item__name {
+  font-size: 11px;
+  color: var(--text-secondary);
+}
+
+.prayer-item__time {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--text-primary);
+  font-variant-numeric: tabular-nums;
+}
+
+.prayer-item--next .prayer-item__name,
+.prayer-item--next .prayer-item__time {
+  color: var(--islamic-green);
+}
+
+.prayer-widget__city-input {
+  margin-top: 8px;
+  width: 100%;
+  background: var(--bg-input);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 5px 8px;
+  font-size: 11px;
+  color: var(--text-primary);
+  outline: none;
+  font-family: inherit;
+}
+.prayer-widget__city-input:focus { border-color: var(--islamic-green); }
+
+/* ── Responsive collapse for narrow sidebar ─────────────────────────────────── */
+@media (max-width: 300px) {
+  .islamic-studio__nav,
+  .islamic-studio__refs { display: none; }
+}
+
+/* ── Scrollbar theme ────────────────────────────────────────────────────────── */
+.islamic-chat__messages::-webkit-scrollbar,
+.ref-panel__body::-webkit-scrollbar,
+.topic-nav__body::-webkit-scrollbar,
+.islamic-ai-panel__body::-webkit-scrollbar { width: 4px; }
+.islamic-chat__messages::-webkit-scrollbar-thumb,
+.ref-panel__body::-webkit-scrollbar-thumb,
+.topic-nav__body::-webkit-scrollbar-thumb,
+.islamic-ai-panel__body::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 2px;
+}
+
+/* ── Quran display in studio ────────────────────────────────────────────────── */
+.quran-verse-display {
+  font-family: var(--arabic-font);
+  font-size: 20px;
+  line-height: 2.2;
+  direction: rtl;
+  text-align: right;
+  color: var(--text-primary);
+  padding: 12px 16px;
+  background: var(--islamic-green-muted);
+  border-radius: var(--radius-md);
+  border: 1px solid rgba(21, 128, 61, 0.2);
+}
+
+/* ── Bismillah header ───────────────────────────────────────────────────────── */
+.bismillah-header {
+  font-family: var(--arabic-font);
+  font-size: 22px;
+  text-align: center;
+  color: var(--islamic-gold);
+  padding: 8px;
+  letter-spacing: 2px;
+  direction: rtl;
+}

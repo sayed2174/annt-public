@@ -1,0 +1,576 @@
+/* ═══════════════════════════════════════════════════════════
+   AWMS PPT Creator Studio - Vanilla CSS Layout Styles
+   Scoped to match the AWMS design system and theme variables
+   ═══════════════════════════════════════════════════════════ */
+
+/* Base Layout & Utility Scopes */
+.ppt-maker-studio {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  width: 100%;
+  background-color: var(--bg-primary) !important;
+  color: var(--text-primary) !important;
+  font-family: var(--font-sans), sans-serif;
+  overflow: hidden;
+}
+
+/* Flexbox Layout Utilities */
+.ppt-maker-studio .flex { display: flex !important; }
+.ppt-maker-studio .flex-col { flex-direction: column !important; }
+.ppt-maker-studio .flex-row { flex-direction: row !important; }
+.ppt-maker-studio .flex-1 { flex: 1 1 0% !important; min-height: 0; min-width: 0; }
+.ppt-maker-studio .shrink-0 { flex-shrink: 0 !important; }
+.ppt-maker-studio .flex-wrap { flex-wrap: wrap !important; }
+.ppt-maker-studio .flex-nowrap { flex-wrap: nowrap !important; }
+
+.ppt-maker-studio .items-center { align-items: center !important; }
+.ppt-maker-studio .items-start { align-items: flex-start !important; }
+.ppt-maker-studio .items-stretch { align-items: stretch !important; }
+.ppt-maker-studio .items-end { align-items: flex-end !important; }
+
+.ppt-maker-studio .justify-between { justify-content: space-between !important; }
+.ppt-maker-studio .justify-center { justify-content: center !important; }
+.ppt-maker-studio .justify-start { justify-content: flex-start !important; }
+.ppt-maker-studio .justify-end { justify-content: flex-end !important; }
+
+/* Grid Layout Utilities */
+.ppt-maker-studio .grid { display: grid !important; }
+.ppt-maker-studio .grid-cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; }
+.ppt-maker-studio .grid-cols-3 { grid-template-columns: repeat(3, minmax(0, 1fr)) !important; }
+.ppt-maker-studio .grid-cols-4 { grid-template-columns: repeat(4, minmax(0, 1fr)) !important; }
+.ppt-maker-studio .grid-cols-8 { grid-template-columns: repeat(8, minmax(0, 1fr)) !important; }
+.ppt-maker-studio .col-span-1 { grid-column: span 1 / span 1 !important; }
+.ppt-maker-studio .col-span-2 { grid-column: span 2 / span 2 !important; }
+.ppt-maker-studio .col-span-3 { grid-column: span 3 / span 3 !important; }
+
+@media (min-width: 768px) {
+  .ppt-maker-studio .md\:grid-cols-3 { grid-template-columns: repeat(3, minmax(0, 1fr)) !important; }
+  .ppt-maker-studio .md\:grid-cols-4 { grid-template-columns: repeat(4, minmax(0, 1fr)) !important; }
+}
+@media (min-width: 1024px) {
+  .ppt-maker-studio .lg\:grid-cols-4 { grid-template-columns: repeat(4, minmax(0, 1fr)) !important; }
+}
+
+/* Spacers & Padding */
+.ppt-maker-studio .gap-1 { gap: 0.25rem !important; }
+.ppt-maker-studio .gap-2 { gap: 0.5rem !important; }
+.ppt-maker-studio .gap-3 { gap: 0.75rem !important; }
+.ppt-maker-studio .gap-4 { gap: 1rem !important; }
+.ppt-maker-studio .gap-6 { gap: 1.5rem !important; }
+
+.ppt-maker-studio .p-1 { padding: 0.25rem !important; }
+.ppt-maker-studio .p-1\.5 { padding: 0.375rem !important; }
+.ppt-maker-studio .p-2 { padding: 0.5rem !important; }
+.ppt-maker-studio .p-3 { padding: 0.75rem !important; }
+.ppt-maker-studio .p-4 { padding: 1rem !important; }
+.ppt-maker-studio .p-6 { padding: 1.5rem !important; }
+
+.ppt-maker-studio .px-1 { padding-left: 0.25rem !important; padding-right: 0.25rem !important; }
+.ppt-maker-studio .px-2 { padding-left: 0.5rem !important; padding-right: 0.5rem !important; }
+.ppt-maker-studio .px-3 { padding-left: 0.75rem !important; padding-right: 0.75rem !important; }
+.ppt-maker-studio .px-4 { padding-left: 1rem !important; padding-right: 1rem !important; }
+.ppt-maker-studio .px-6 { padding-left: 1.5rem !important; padding-right: 1.5rem !important; }
+
+.ppt-maker-studio .py-1 { padding-top: 0.25rem !important; padding-bottom: 0.25rem !important; }
+.ppt-maker-studio .py-1\.5 { padding-top: 0.375rem !important; padding-bottom: 0.375rem !important; }
+.ppt-maker-studio .py-2 { padding-top: 0.5rem !important; padding-bottom: 0.5rem !important; }
+.ppt-maker-studio .py-2\.5 { padding-top: 0.625rem !important; padding-bottom: 0.625rem !important; }
+.ppt-maker-studio .py-3 { padding-top: 0.75rem !important; padding-bottom: 0.75rem !important; }
+.ppt-maker-studio .py-4 { padding-top: 1rem !important; padding-bottom: 1rem !important; }
+
+.ppt-maker-studio .m-1 { margin: 0.25rem !important; }
+.ppt-maker-studio .m-2 { margin: 0.5rem !important; }
+.ppt-maker-studio .mt-0\.5 { margin-top: 0.125rem !important; }
+.ppt-maker-studio .mt-1 { margin-top: 0.25rem !important; }
+.ppt-maker-studio .mt-2 { margin-top: 0.5rem !important; }
+.ppt-maker-studio .mt-3 { margin-top: 0.75rem !important; }
+.ppt-maker-studio .mt-4 { margin-top: 1rem !important; }
+.ppt-maker-studio .mb-1 { margin-bottom: 0.25rem !important; }
+.ppt-maker-studio .mb-2 { margin-bottom: 0.5rem !important; }
+.ppt-maker-studio .mb-3 { margin-bottom: 0.75rem !important; }
+.ppt-maker-studio .mb-4 { margin-bottom: 1rem !important; }
+.ppt-maker-studio .mb-6 { margin-bottom: 1.5rem !important; }
+.ppt-maker-studio .mr-2 { margin-right: 0.5rem !important; }
+.ppt-maker-studio .mr-3 { margin-right: 0.75rem !important; }
+.ppt-maker-studio .mx-auto { margin-left: auto !important; margin-right: auto !important; }
+
+.ppt-maker-studio .space-y-1 > * + * { margin-top: 0.25rem !important; }
+.ppt-maker-studio .space-y-2 > * + * { margin-top: 0.5rem !important; }
+.ppt-maker-studio .space-y-3 > * + * { margin-top: 0.75rem !important; }
+.ppt-maker-studio .space-y-4 > * + * { margin-top: 1rem !important; }
+.ppt-maker-studio .space-y-6 > * + * { margin-top: 1.5rem !important; }
+
+.ppt-maker-studio .space-x-2 > * + * { margin-left: 0.5rem !important; }
+
+/* Dimensions & Widths */
+.ppt-maker-studio .h-full { height: 100% !important; }
+.ppt-maker-studio .w-full { width: 100% !important; }
+.ppt-maker-studio .w-72 { width: 18rem !important; }
+.ppt-maker-studio .w-80 { width: 20rem !important; }
+.ppt-maker-studio .w-6 { width: 1.5rem !important; }
+.ppt-maker-studio .h-6 { height: 1.5rem !important; }
+.ppt-maker-studio .w-8 { width: 2rem !important; }
+.ppt-maker-studio .h-8 { height: 2rem !important; }
+.ppt-maker-studio .w-4 { width: 1rem !important; }
+.ppt-maker-studio .h-4 { height: 1rem !important; }
+.ppt-maker-studio .w-5 { width: 1.25rem !important; }
+.ppt-maker-studio .h-5 { height: 1.25rem !important; }
+.ppt-maker-studio .w-10 { width: 2.5rem !important; }
+.ppt-maker-studio .h-10 { height: 2.5rem !important; }
+.ppt-maker-studio .w-12 { width: 3rem !important; }
+.ppt-maker-studio .h-12 { height: 3rem !important; }
+.ppt-maker-studio .w-3\.5 { width: 0.875rem !important; }
+.ppt-maker-studio .h-3\.5 { height: 0.875rem !important; }
+.ppt-maker-studio .aspect-video { aspect-ratio: 16 / 9 !important; }
+
+/* Borders & Rounding */
+.ppt-maker-studio .border { border: 1px solid var(--border) !important; }
+.ppt-maker-studio .border-2 { border: 2px solid var(--border) !important; }
+.ppt-maker-studio .border-t { border-top: 1px solid var(--border) !important; }
+.ppt-maker-studio .border-b { border-bottom: 1px solid var(--border) !important; }
+.ppt-maker-studio .border-r { border-right: 1px solid var(--border) !important; }
+.ppt-maker-studio .border-l { border-left: 1px solid var(--border) !important; }
+.ppt-maker-studio .border-dashed { border-style: dashed !important; }
+.ppt-maker-studio .border-inherit { border-color: inherit !important; }
+
+.ppt-maker-studio .rounded { border-radius: var(--radius-sm) !important; }
+.ppt-maker-studio .rounded-lg { border-radius: var(--radius-md) !important; }
+.ppt-maker-studio .rounded-xl { border-radius: var(--radius-lg) !important; }
+.ppt-maker-studio .rounded-2xl { border-radius: var(--radius-xl) !important; }
+.ppt-maker-studio .rounded-full { border-radius: var(--radius-full) !important; }
+
+/* Typography */
+.ppt-maker-studio .text-xs { font-size: 0.75rem !important; }
+.ppt-maker-studio .text-sm { font-size: 0.875rem !important; }
+.ppt-maker-studio .text-base { font-size: 1rem !important; }
+.ppt-maker-studio .text-lg { font-size: 1.125rem !important; }
+.ppt-maker-studio .text-xl { font-size: 1.25rem !important; }
+.ppt-maker-studio .text-2xl { font-size: 1.5rem !important; }
+.ppt-maker-studio .text-3xl { font-size: 1.875rem !important; }
+.ppt-maker-studio .text-4xl { font-size: 2.25rem !important; }
+.ppt-maker-studio .text-5xl { font-size: 3rem !important; }
+
+.ppt-maker-studio .font-normal { font-weight: 400 !important; }
+.ppt-maker-studio .font-medium { font-weight: 500 !important; }
+.ppt-maker-studio .font-semibold { font-weight: 600 !important; }
+.ppt-maker-studio .font-bold { font-weight: 700 !important; }
+
+.ppt-maker-studio .text-center { text-align: center !important; }
+.ppt-maker-studio .text-left { text-align: left !important; }
+.ppt-maker-studio .text-right { text-align: right !important; }
+
+.ppt-maker-studio .truncate {
+  overflow: hidden !important;
+  text-overflow: ellipsis !important;
+  white-space: nowrap !important;
+}
+
+.ppt-maker-studio .line-clamp-2 {
+  display: -webkit-box !important;
+  -webkit-line-clamp: 2 !important;
+  -webkit-box-orient: vertical !important;
+  overflow: hidden !important;
+}
+
+/* Positioning & Display */
+.ppt-maker-studio .relative { position: relative !important; }
+.ppt-maker-studio .absolute { position: absolute !important; }
+.ppt-maker-studio .fixed { position: fixed !important; }
+.ppt-maker-studio .inset-0 { position: absolute !important; top: 0 !important; left: 0 !important; right: 0 !important; bottom: 0 !important; }
+.ppt-maker-studio .top-1 { top: 0.25rem !important; }
+.ppt-maker-studio .top-2 { top: 0.5rem !important; }
+.ppt-maker-studio .top-3 { top: 0.75rem !important; }
+.ppt-maker-studio .right-2 { right: 0.5rem !important; }
+.ppt-maker-studio .right-3 { right: 0.75rem !important; }
+.ppt-maker-studio .-top-2 { top: -0.5rem !important; }
+.ppt-maker-studio .-left-2 { left: -0.5rem !important; }
+.ppt-maker-studio .-left-6 { left: -1.5rem !important; }
+.ppt-maker-studio .z-50 { z-index: 50 !important; }
+
+.ppt-maker-studio .overflow-hidden { overflow: hidden !important; }
+.ppt-maker-studio .overflow-y-auto { overflow-y: auto !important; }
+.ppt-maker-studio .overflow-x-auto { overflow-x: auto !important; }
+
+.ppt-maker-studio .cursor-pointer { cursor: pointer !important; }
+.ppt-maker-studio .cursor-move { cursor: move !important; }
+.ppt-maker-studio .pointer-events-none { pointer-events: none !important; }
+
+/* Colors & Theming (Isolated mappings) */
+.ppt-maker-studio button,
+.ppt-maker-studio div,
+.ppt-maker-studio input,
+.ppt-maker-studio textarea,
+.ppt-maker-studio select {
+  transition: all var(--transition-fast);
+}
+
+/* Dark mode default mappings */
+.ppt-maker-studio.bg-\[\#0d1117\] { background-color: var(--bg-primary) !important; }
+.ppt-maker-studio .bg-\[\#0d1117\],
+.ppt-maker-studio .bg-\[\#0d0d14\] { background-color: var(--bg-primary) !important; }
+.ppt-maker-studio .bg-\[\#161b22\] { background-color: var(--bg-secondary) !important; }
+.ppt-maker-studio .border-\[\#30363d\] { border-color: var(--border) !important; }
+.ppt-maker-studio .border-\[\#21262d\] { border-color: var(--border-subtle) !important; }
+
+/* Light theme overrides */
+.ppt-maker-studio.bg-gray-50 { background-color: var(--bg-secondary) !important; }
+.ppt-maker-studio .bg-white { background-color: var(--bg-primary) !important; }
+.ppt-maker-studio .bg-gray-50 { background-color: var(--bg-secondary) !important; }
+.ppt-maker-studio .bg-gray-100 { background-color: var(--bg-tertiary) !important; }
+.ppt-maker-studio .bg-gray-700 { background-color: var(--bg-hover) !important; }
+.ppt-maker-studio .bg-gray-800 { background-color: var(--bg-input) !important; }
+.ppt-maker-studio .border-gray-200 { border-color: var(--border) !important; }
+.ppt-maker-studio .border-gray-300 { border-color: var(--border) !important; }
+.ppt-maker-studio .border-gray-700 { border-color: var(--border-subtle) !important; }
+
+/* Custom Text and Accent overrides mapped to AWMS Design Variables */
+.ppt-maker-studio .text-white { color: var(--text-primary) !important; }
+.ppt-maker-studio .text-gray-900 { color: var(--text-primary) !important; }
+.ppt-maker-studio .text-gray-800 { color: var(--text-primary) !important; }
+.ppt-maker-studio .text-gray-700 { color: var(--text-secondary) !important; }
+.ppt-maker-studio .text-gray-600 { color: var(--text-secondary) !important; }
+.ppt-maker-studio .text-gray-500 { color: var(--text-tertiary) !important; }
+.ppt-maker-studio .text-gray-400 { color: var(--text-secondary) !important; }
+.ppt-maker-studio .text-gray-300 { color: var(--text-secondary) !important; }
+.ppt-maker-studio .text-slate-100 { color: var(--text-primary) !important; }
+.ppt-maker-studio .text-slate-300 { color: var(--text-secondary) !important; }
+.ppt-maker-studio .text-slate-400 { color: var(--text-secondary) !important; }
+.ppt-maker-studio .text-slate-500 { color: var(--text-tertiary) !important; }
+
+.ppt-maker-studio .bg-blue-500,
+.ppt-maker-studio .bg-blue-600 { background-color: var(--accent) !important; color: var(--accent-text) !important; }
+.ppt-maker-studio .bg-blue-500\/10,
+.ppt-maker-studio .bg-blue-500\/20,
+.ppt-maker-studio .bg-blue-50 { background-color: var(--accent-muted) !important; }
+.ppt-maker-studio .text-blue-400,
+.ppt-maker-studio .text-blue-500,
+.ppt-maker-studio .text-blue-600 { color: var(--accent) !important; }
+.ppt-maker-studio .border-blue-500 { border-color: var(--accent) !important; }
+.ppt-maker-studio .hover\:border-blue-500\/50:hover { border-color: var(--accent) !important; }
+.ppt-maker-studio .hover\:text-blue-400:hover { color: var(--accent) !important; }
+
+.ppt-maker-studio .bg-green-500\/10,
+.ppt-maker-studio .bg-green-500\/20,
+.ppt-maker-studio .bg-green-100,
+.ppt-maker-studio .bg-green-50 { background-color: var(--success-muted) !important; }
+.ppt-maker-studio .text-green-400,
+.ppt-maker-studio .text-green-700,
+.ppt-maker-studio .text-green-600 { color: var(--success) !important; }
+.ppt-maker-studio .border-green-500,
+.ppt-maker-studio .border-green-500\/30 { border-color: var(--success) !important; }
+.ppt-maker-studio .hover\:bg-green-500\/30:hover,
+.ppt-maker-studio .hover\:bg-green-200:hover,
+.ppt-maker-studio .hover\:bg-green-100:hover { background-color: var(--success-muted) !important; }
+
+.ppt-maker-studio .bg-red-500\/10,
+.ppt-maker-studio .bg-red-500\/20,
+.ppt-maker-studio .bg-red-50 { background-color: var(--error-muted) !important; }
+.ppt-maker-studio .text-red-400,
+.ppt-maker-studio .text-red-505,
+.ppt-maker-studio .text-red-500 { color: var(--error) !important; }
+.ppt-maker-studio .hover\:bg-red-500\/20:hover,
+.ppt-maker-studio .hover\:bg-red-500\/30:hover,
+.ppt-maker-studio .hover\:bg-red-100:hover { background-color: var(--error-muted) !important; }
+
+.ppt-maker-studio .bg-orange-500\/20,
+.ppt-maker-studio .bg-orange-100 { background-color: var(--warning-muted) !important; }
+.ppt-maker-studio .text-orange-400,
+.ppt-maker-studio .text-orange-600 { color: var(--warning) !important; }
+
+.ppt-maker-studio .bg-white\/5 { background-color: var(--hover) !important; }
+.ppt-maker-studio .bg-white\/10 { background-color: var(--bg-hover) !important; }
+.ppt-maker-studio .hover\:bg-white\/5:hover { background-color: var(--hover) !important; }
+.ppt-maker-studio .hover\:bg-white\/10:hover { background-color: var(--bg-hover) !important; }
+.ppt-maker-studio .hover\:bg-gray-50:hover { background-color: var(--bg-hover) !important; }
+.ppt-maker-studio .hover\:bg-gray-100:hover { background-color: var(--bg-hover) !important; }
+.ppt-maker-studio .hover\:bg-gray-600:hover { background-color: var(--bg-hover) !important; }
+
+.ppt-maker-studio .backdrop-blur-sm {
+  backdrop-filter: blur(4px) !important;
+  -webkit-backdrop-filter: blur(4px) !important;
+}
+.ppt-maker-studio .bg-black\/60 {
+  background-color: rgba(0, 0, 0, 0.6) !important;
+}
+
+/* Custom card size layouts */
+.ppt-maker-studio .max-w-4xl {
+  max-width: 56rem !important;
+}
+.ppt-maker-studio .max-h-\[85vh\] {
+  max-height: 85vh !important;
+}
+
+/* Interactive Hover Animations */
+.ppt-maker-studio button:hover {
+  filter: brightness(1.1);
+}
+.ppt-maker-studio input:focus,
+.ppt-maker-studio textarea:focus {
+  border-color: var(--accent) !important;
+  outline: none;
+  box-shadow: 0 0 0 2px var(--accent-muted);
+}
+
+/* Animations */
+.ppt-maker-studio .animate-spin {
+  animation: spin 1s linear infinite;
+}
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+/* Slide Editor layout components (canvas grids & positioning) */
+.ppt-maker-studio .bg-slate-900 { background-color: var(--bg-primary) !important; }
+.ppt-maker-studio .bg-slate-800 { background-color: var(--bg-secondary) !important; }
+
+/* Slide Editor Canvas Container */
+.ppt-maker-studio .slide-editor-canvas-container {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  overflow: auto;
+  padding: 2rem;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--bg-secondary);
+}
+
+/* Slide Frame Preview Aspect 16:9 */
+.ppt-maker-studio .slide-frame-container {
+  width: 100%;
+  max-width: 850px;
+  aspect-ratio: 16 / 9;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+  position: relative;
+  overflow: hidden;
+  background-color: var(--bg-primary);
+  border: 1px solid var(--border);
+}
+
+/* Forms Control styling */
+.ppt-maker-studio input[type="text"],
+.ppt-maker-studio select {
+  width: 100%;
+  padding: 0.5rem 0.75rem;
+  border-radius: var(--radius-md);
+  background-color: var(--bg-input);
+  border: 1px solid var(--border);
+  color: var(--text-primary);
+  font-size: 0.875rem;
+}
+
+/* Hide Group Controls buttons by default and show on hover */
+.ppt-maker-studio .group:hover .group-hover\:opacity-100 {
+  opacity: 1 !important;
+}
+
+/* Fix tabs overflow */
+.ppt-maker-studio .flex-nowrap::-webkit-scrollbar {
+  display: none;
+}
+
+
+/* ═══════════════════════════════════════════════════════════
+   AWMS PPT Creator Studio - Added Missing Utility Classes
+   ═══════════════════════════════════════════════════════════ */
+
+/* Display & Visibility */
+.ppt-maker-studio .block { display: block !important; }
+.ppt-maker-studio .flex-none { flex: none !important; }
+.ppt-maker-studio .min-w-0 { min-width: 0 !important; }
+.ppt-maker-studio .opacity-0 { opacity: 0 !important; }
+.ppt-maker-studio .opacity-20 { opacity: 0.2 !important; }
+.ppt-maker-studio .opacity-30 { opacity: 0.3 !important; }
+.ppt-maker-studio .opacity-50 { opacity: 0.5 !important; }
+.ppt-maker-studio .overflow-auto { overflow: auto !important; }
+.ppt-maker-studio .whitespace-nowrap { white-space: nowrap !important; }
+
+/* Sizing & Positioning */
+.ppt-maker-studio .w-16 { width: 4rem !important; }
+.ppt-maker-studio .h-16 { height: 4rem !important; }
+.ppt-maker-studio .w-24 { width: 6rem !important; }
+.ppt-maker-studio .h-2 { height: 0.5rem !important; }
+.ppt-maker-studio .h-24 { height: 6rem !important; }
+.ppt-maker-studio .w-3\.5 { width: 0.875rem !important; }
+.ppt-maker-studio .h-3\.5 { height: 0.875rem !important; }
+.ppt-maker-studio .left-0 { left: 0 !important; }
+.ppt-maker-studio .left-3 { left: 0.75rem !important; }
+.ppt-maker-studio .top-1\/2 { top: 50% !important; }
+.ppt-maker-studio .top-full { top: 100% !important; }
+.ppt-maker-studio .-translate-y-1\/2 { transform: translateY(-50%) !important; }
+.ppt-maker-studio .rotate-180 { transform: rotate(180deg) !important; }
+.ppt-maker-studio .z-30 { z-index: 30 !important; }
+
+/* Width/Height Limits */
+.ppt-maker-studio .max-w-3xl { max-width: 100% !important; }
+.ppt-maker-studio .max-w-\[1400px\] { max-width: 100% !important; }
+.ppt-maker-studio .max-h-\[85vh\] { max-height: 85vh !important; }
+@media (min-width: 1024px) {
+  .ppt-maker-studio .lg\:w-\[1100px\] { max-width: 100% !important; width: 100% !important; }
+}
+
+/* Margin & Padding */
+.ppt-maker-studio .m-auto { margin: auto !important; }
+.ppt-maker-studio .mb-8 { margin-bottom: 2rem !important; }
+.ppt-maker-studio .mb-16 { margin-bottom: 4rem !important; }
+.ppt-maker-studio .mt-8 { margin-top: 2rem !important; }
+.ppt-maker-studio .mt-auto { margin-top: auto !important; }
+.ppt-maker-studio .p-10 { padding: 2.5rem !important; }
+.ppt-maker-studio .p-1\.5 { padding: 0.375rem !important; }
+.ppt-maker-studio .pl-6 { padding-left: 1.5rem !important; }
+.ppt-maker-studio .pl-9 { padding-left: 2.25rem !important; }
+.ppt-maker-studio .pr-2 { padding-right: 0.5rem !important; }
+.ppt-maker-studio .pr-4 { padding-right: 1rem !important; }
+.ppt-maker-studio .pr-6 { padding-right: 1.5rem !important; }
+.ppt-maker-studio .pt-0\.5 { padding-top: 0.125rem !important; }
+.ppt-maker-studio .px-1\.5 { padding-left: 0.375rem !important; padding-right: 0.375rem !important; }
+.ppt-maker-studio .py-0\.5 { padding-top: 0.125rem !important; padding-bottom: 0.125rem !important; }
+.ppt-maker-studio .py-1\.5 { padding-top: 0.375rem !important; padding-bottom: 0.375rem !important; }
+.ppt-maker-studio .py-2\.5 { padding-top: 0.625rem !important; padding-bottom: 0.625rem !important; }
+@media (min-width: 768px) {
+  .ppt-maker-studio .md\:p-16 { padding: 4rem !important; }
+}
+
+/* Borders & Formatting */
+.ppt-maker-studio .border-none { border: none !important; }
+.ppt-maker-studio .resize-none { resize: none !important; }
+.ppt-maker-studio .capitalize { text-transform: capitalize !important; }
+.ppt-maker-studio .italic { font-style: italic !important; }
+.ppt-maker-studio .leading-none { line-height: 1 !important; }
+.ppt-maker-studio .rounded-md { border-radius: var(--radius-md) !important; }
+
+/* Grid Gaps */
+.ppt-maker-studio .gap-1\.5 { gap: 0.375rem !important; }
+.ppt-maker-studio .gap-8 { gap: 2rem !important; }
+
+/* Borders & Shadow Utilities */
+.ppt-maker-studio .border-gray-700\/50 { border-color: rgba(128, 128, 128, 0.25) !important; }
+.ppt-maker-studio .border-gray-500\/20 { border-color: rgba(128, 128, 128, 0.15) !important; }
+.ppt-maker-studio .border-white\/20 { border-color: rgba(255, 255, 255, 0.2) !important; }
+.ppt-maker-studio .border-white\/10 { border-color: rgba(255, 255, 255, 0.1) !important; }
+.ppt-maker-studio .border-blue-200 { border-color: var(--accent-muted) !important; }
+.ppt-maker-studio .border-green-200 { border-color: var(--success-muted) !important; }
+.ppt-maker-studio .border-blue-500\/30 { border-color: rgba(59, 130, 246, 0.3) !important; }
+
+.ppt-maker-studio .shadow-sm { box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05) !important; }
+.ppt-maker-studio .shadow-lg { box-shadow: var(--shadow-lg) !important; }
+.ppt-maker-studio .shadow-2xl { box-shadow: var(--shadow-xl) !important; }
+.ppt-maker-studio .shadow-black\/50 { box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5) !important; }
+.ppt-maker-studio .shadow-gray-200\/50 { box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.08) !important; }
+
+/* Backgrounds & Gradients */
+.ppt-maker-studio .bg-blue-100 { background-color: var(--accent-muted) !important; }
+.ppt-maker-studio .bg-gray-200 { background-color: var(--bg-hover) !important; }
+.ppt-maker-studio .bg-green-500 { background-color: var(--success) !important; }
+.ppt-maker-studio .bg-green-600 { background-color: var(--success) !important; }
+.ppt-maker-studio .bg-transparent { background-color: transparent !important; }
+
+.ppt-maker-studio .bg-gradient-to-br {
+  background-image: linear-gradient(135deg, var(--tw-gradient-from, var(--bg-secondary)), var(--tw-gradient-to, var(--bg-tertiary))) !important;
+}
+.ppt-maker-studio .from-gray-800 {
+  --tw-gradient-from: var(--bg-secondary) !important;
+}
+.ppt-maker-studio .to-gray-900 {
+  --tw-gradient-to: var(--bg-tertiary) !important;
+}
+
+/* Typography & Fonts */
+.ppt-maker-studio .font-extrabold { font-weight: 800 !important; }
+.ppt-maker-studio .font-light { font-weight: 300 !important; }
+.ppt-maker-studio .font-serif { font-family: Georgia, Cambria, "Times New Roman", Times, serif !important; }
+
+@media (min-width: 768px) {
+  .ppt-maker-studio .md\:text-2xl { font-size: 1.5rem !important; }
+  .ppt-maker-studio .md\:text-3xl { font-size: 1.875rem !important; }
+  .ppt-maker-studio .md\:text-4xl { font-size: 2.25rem !important; }
+  .ppt-maker-studio .md\:text-6xl { font-size: 3.75rem !important; }
+  .ppt-maker-studio .md\:text-7xl { font-size: 4.5rem !important; }
+}
+
+.ppt-maker-studio .text-\[10px\] { font-size: 0.625rem !important; }
+.ppt-maker-studio .text-\[6px\] { font-size: 0.375rem !important; }
+.ppt-maker-studio .text-\[8px\] { font-size: 0.5rem !important; }
+.ppt-maker-studio .text-black { color: #000000 !important; }
+.ppt-maker-studio .text-gray-200 { color: var(--text-primary) !important; }
+
+/* Transitions */
+.ppt-maker-studio .transition-all {
+  transition-property: all !important;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1) !important;
+  transition-duration: 150ms !important;
+}
+.ppt-maker-studio .transition-colors {
+  transition-property: color, background-color, border-color, text-decoration-color, fill, stroke !important;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1) !important;
+  transition-duration: 150ms !important;
+}
+.ppt-maker-studio .transition-opacity {
+  transition-property: opacity !important;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1) !important;
+  transition-duration: 150ms !important;
+}
+.ppt-maker-studio .transition-transform {
+  transition-property: transform !important;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1) !important;
+  transition-duration: 150ms !important;
+}
+.ppt-maker-studio .duration-300 {
+  transition-duration: 300ms !important;
+}
+
+/* Form Fields & Interactive Overrides */
+.ppt-maker-studio .focus\:border-blue-500:focus { border-color: var(--accent) !important; }
+.ppt-maker-studio .focus\:ring-0:focus { box-shadow: none !important; }
+.ppt-maker-studio .focus\:ring-2:focus { box-shadow: 0 0 0 2px var(--accent-muted) !important; }
+.ppt-maker-studio .focus\:ring-blue-500\/20:focus { box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.2) !important; }
+
+.ppt-maker-studio .hover\:bg-blue-200:hover { background-color: var(--accent-muted) !important; }
+.ppt-maker-studio .hover\:bg-blue-500\/30:hover { background-color: var(--accent-muted) !important; }
+.ppt-maker-studio .hover\:bg-blue-600:hover { background-color: var(--accent) !important; filter: brightness(0.95); }
+.ppt-maker-studio .hover\:bg-blue-700:hover { background-color: var(--accent) !important; filter: brightness(0.9); }
+.ppt-maker-studio .hover\:bg-gray-100:hover { background-color: var(--bg-hover) !important; }
+.ppt-maker-studio .hover\:bg-gray-200:hover { background-color: var(--bg-hover) !important; }
+.ppt-maker-studio .hover\:bg-gray-50:hover { background-color: var(--bg-hover) !important; }
+.ppt-maker-studio .hover\:bg-gray-600:hover { background-color: var(--bg-hover) !important; }
+.ppt-maker-studio .hover\:bg-gray-700:hover { background-color: var(--bg-hover) !important; }
+.ppt-maker-studio .hover\:bg-green-100:hover { background-color: var(--success-muted) !important; }
+.ppt-maker-studio .hover\:bg-green-200:hover { background-color: var(--success-muted) !important; }
+.ppt-maker-studio .hover\:bg-green-500\/30:hover { background-color: var(--success-muted) !important; }
+.ppt-maker-studio .hover\:bg-red-100:hover { background-color: var(--error-muted) !important; }
+.ppt-maker-studio .hover\:bg-red-500\/20:hover { background-color: var(--error-muted) !important; }
+.ppt-maker-studio .hover\:bg-red-500\/30:hover { background-color: var(--error-muted) !important; }
+.ppt-maker-studio .hover\:bg-white\/10:hover { background-color: var(--hover) !important; }
+.ppt-maker-studio .hover\:bg-white\/5:hover { background-color: var(--hover) !important; }
+.ppt-maker-studio .hover\:border-blue-400:hover { border-color: var(--accent) !important; }
+.ppt-maker-studio .hover\:border-blue-500\/50:hover { border-color: var(--accent) !important; }
+.ppt-maker-studio .hover\:border-gray-300:hover { border-color: var(--border) !important; }
+.ppt-maker-studio .hover\:border-gray-600:hover { border-color: var(--border-subtle) !important; }
+.ppt-maker-studio .hover\:border-white\/20:hover { border-color: rgba(255, 255, 255, 0.2) !important; }
+.ppt-maker-studio .hover\:border-purple-500:hover { border-color: var(--accent) !important; }
+
+.ppt-maker-studio .hover\:text-blue-400:hover { color: var(--accent) !important; }
+.ppt-maker-studio .hover\:text-blue-600:hover { color: var(--accent) !important; }
+.ppt-maker-studio .hover\:text-gray-200:hover { color: var(--text-primary) !important; }
+.ppt-maker-studio .hover\:text-gray-300:hover { color: var(--text-primary) !important; }
+.ppt-maker-studio .hover\:text-gray-700:hover { color: var(--text-secondary) !important; }
+.ppt-maker-studio .hover\:text-gray-900:hover { color: var(--text-primary) !important; }
+
+.ppt-maker-studio .disabled\:opacity-0:disabled { opacity: 0 !important; }
+.ppt-maker-studio .disabled\:opacity-50:disabled { opacity: 0.5 !important; }
+.ppt-maker-studio .disabled\:cursor-not-allowed:disabled { cursor: not-allowed !important; }
+
+/* Placeholders */
+.ppt-maker-studio ::placeholder { color: var(--text-tertiary) !important; opacity: 1 !important; }
+.ppt-maker-studio .placeholder-gray-500\/30::placeholder { color: rgba(128, 128, 128, 0.3) !important; }
+.ppt-maker-studio .placeholder-gray-400::placeholder { color: var(--text-tertiary) !important; }
+.ppt-maker-studio .placeholder-gray-500::placeholder { color: var(--text-tertiary) !important; }
+
+/* Group Hover States */
+.ppt-maker-studio .group-hover\:opacity-100 { transition: opacity 150ms ease-in-out !important; }
+.ppt-maker-studio .group:hover .group-hover\:opacity-100 { opacity: 1 !important; }
+.ppt-maker-studio .hover\:opacity-100:hover { opacity: 1 !important; }

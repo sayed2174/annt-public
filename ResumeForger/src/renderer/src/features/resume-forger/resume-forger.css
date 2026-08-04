@@ -1,0 +1,951 @@
+/* ═══════════════════════════════════════════════════════════
+   AWMS Resume Forger Studio - Scoped Stylesheet
+   Auto-generated and mapped to AWMS Design Variables
+   ═══════════════════════════════════════════════════════════ */
+
+.resume-forger-studio {
+  display: flex;
+  flex-direction: row;
+  height: 100%;
+  width: 100%;
+  background-color: var(--bg-primary) !important;
+  color: var(--text-primary) !important;
+  font-family: var(--font-sans), sans-serif;
+  overflow: hidden;
+}
+
+
+.resume-forger-studio .flex { display: flex !important; }
+
+.resume-forger-studio .flex-col { flex-direction: column !important; }
+
+.resume-forger-studio .flex-1 { flex: 1 1 0% !important; min-height: 0; min-width: 0; }
+
+.resume-forger-studio .shrink-0 { flex-shrink: 0 !important; }
+
+.resume-forger-studio .items-center { align-items: center !important; }
+
+.resume-forger-studio .items-start { align-items: flex-start !important; }
+
+.resume-forger-studio .justify-between { justify-content: space-between !important; }
+
+.resume-forger-studio .justify-center { justify-content: center !important; }
+
+.resume-forger-studio .grid { display: grid !important; }
+
+.resume-forger-studio .grid-cols-3 { grid-template-columns: repeat(3, minmax(0, 1fr)) !important; }
+
+.resume-forger-studio .gap-1 { gap: 0.25rem !important; }
+.resume-forger-studio .gap-2 { gap: 0.5rem !important; }
+.resume-forger-studio .gap-3 { gap: 0.75rem !important; }
+.resume-forger-studio .gap-4 { gap: 1rem !important; }
+.resume-forger-studio .gap-5 { gap: 1.25rem !important; }
+.resume-forger-studio .gap-6 { gap: 1.5rem !important; }
+.resume-forger-studio .gap-8 { gap: 2rem !important; }
+
+.resume-forger-studio .p-1 { padding: 0.25rem !important; }
+
+.resume-forger-studio .p-1\.5 { padding: 0.375rem !important; }
+
+.resume-forger-studio .p-2 { padding: 0.5rem !important; }
+
+.resume-forger-studio .p-3 { padding: 0.75rem !important; }
+
+.resume-forger-studio .p-4 { padding: 1rem !important; }
+
+.resume-forger-studio .p-6 { padding: 1.5rem !important; }
+
+.resume-forger-studio .px-2 { padding-left: 0.5rem !important; padding-right: 0.5rem !important; }
+
+.resume-forger-studio .px-3 { padding-left: 0.75rem !important; padding-right: 0.75rem !important; }
+
+.resume-forger-studio .px-4 { padding-left: 1rem !important; padding-right: 1rem !important; }
+
+.resume-forger-studio .px-6 { padding-left: 1.5rem !important; padding-right: 1.5rem !important; }
+
+.resume-forger-studio .py-1 { padding-top: 0.25rem !important; padding-bottom: 0.25rem !important; }
+
+.resume-forger-studio .py-1\.5 { padding-top: 0.375rem !important; padding-bottom: 0.375rem !important; }
+
+.resume-forger-studio .py-2 { padding-top: 0.5rem !important; padding-bottom: 0.5rem !important; }
+
+.resume-forger-studio .py-2\.5 { padding-top: 0.625rem !important; padding-bottom: 0.625rem !important; }
+
+.resume-forger-studio .py-3 { padding-top: 0.75rem !important; padding-bottom: 0.75rem !important; }
+
+.resume-forger-studio .py-4 { padding-top: 1rem !important; padding-bottom: 1rem !important; }
+
+.resume-forger-studio .mt-0\.5 { margin-top: 0.125rem !important; }
+
+.resume-forger-studio .mt-1 { margin-top: 0.25rem !important; }
+
+.resume-forger-studio .mt-2 { margin-top: 0.5rem !important; }
+
+.resume-forger-studio .mt-3 { margin-top: 0.75rem !important; }
+
+.resume-forger-studio .mb-1 { margin-bottom: 0.25rem !important; }
+
+.resume-forger-studio .mb-2 { margin-bottom: 0.5rem !important; }
+
+.resume-forger-studio .mb-3 { margin-bottom: 0.75rem !important; }
+
+.resume-forger-studio .mb-4 { margin-bottom: 1rem !important; }
+
+.resume-forger-studio .mb-6 { margin-bottom: 1.5rem !important; }
+
+.resume-forger-studio .mx-auto { margin-left: auto !important; margin-right: auto !important; }
+
+.resume-forger-studio .space-y-1 > * + * { margin-top: 0.25rem !important; }
+.resume-forger-studio .space-y-2 > * + * { margin-top: 0.5rem !important; }
+.resume-forger-studio .space-y-3 > * + * { margin-top: 0.75rem !important; }
+.resume-forger-studio .space-y-4 > * + * { margin-top: 1rem !important; }
+.resume-forger-studio .space-y-5 > * + * { margin-top: 1.25rem !important; }
+.resume-forger-studio .space-y-6 > * + * { margin-top: 1.5rem !important; }
+.resume-forger-studio .space-y-8 > * + * { margin-top: 2rem !important; }
+.resume-forger-studio .space-x-2 > * + * { margin-left: 0.5rem !important; }
+.resume-forger-studio .space-x-3 > * + * { margin-left: 0.75rem !important; }
+.resume-forger-studio .space-x-4 > * + * { margin-left: 1rem !important; }
+
+.resume-forger-studio .h-full { height: 100% !important; }
+
+.resume-forger-studio .w-full { width: 100% !important; }
+
+.resume-forger-studio .w-6 { width: 1.5rem !important; }
+
+.resume-forger-studio .h-6 { height: 1.5rem !important; }
+
+.resume-forger-studio .w-8 { width: 2rem !important; }
+
+.resume-forger-studio .h-8 { height: 2rem !important; }
+
+.resume-forger-studio .w-4 { width: 1rem !important; }
+
+.resume-forger-studio .h-4 { height: 1rem !important; }
+
+.resume-forger-studio .w-5 { width: 1.25rem !important; }
+
+.resume-forger-studio .h-5 { height: 1.25rem !important; }
+
+.resume-forger-studio .w-10 { width: 2.5rem !important; }
+
+.resume-forger-studio .h-10 { height: 2.5rem !important; }
+
+.resume-forger-studio .w-12 { width: 3rem !important; }
+
+.resume-forger-studio .h-12 { height: 3rem !important; }
+
+.resume-forger-studio .border { border: 1px solid var(--border) !important; }
+
+.resume-forger-studio .border-2 { border: 2px solid var(--border) !important; }
+
+.resume-forger-studio .border-t { border-top: 1px solid var(--border) !important; }
+
+.resume-forger-studio .border-b { border-bottom: 1px solid var(--border) !important; }
+
+.resume-forger-studio .border-r { border-right: 1px solid var(--border) !important; }
+
+.resume-forger-studio .border-dashed { border-style: dashed !important; }
+
+.resume-forger-studio .rounded { border-radius: var(--radius-sm) !important; }
+
+.resume-forger-studio .rounded-lg { border-radius: var(--radius-md) !important; }
+
+.resume-forger-studio .rounded-xl { border-radius: var(--radius-lg) !important; }
+
+.resume-forger-studio .rounded-2xl { border-radius: var(--radius-xl) !important; }
+
+.resume-forger-studio .rounded-full { border-radius: var(--radius-full) !important; }
+
+.resume-forger-studio .text-xs { font-size: 0.75rem !important; }
+
+.resume-forger-studio .text-sm { font-size: 0.875rem !important; }
+
+.resume-forger-studio .text-lg { font-size: 1.125rem !important; }
+
+.resume-forger-studio .text-xl { font-size: 1.25rem !important; }
+
+.resume-forger-studio .text-2xl { font-size: 1.5rem !important; }
+
+.resume-forger-studio .text-3xl { font-size: 1.875rem !important; }
+
+.resume-forger-studio .font-medium { font-weight: 500 !important; }
+
+.resume-forger-studio .font-semibold { font-weight: 600 !important; }
+
+.resume-forger-studio .font-bold { font-weight: 700 !important; }
+
+.resume-forger-studio .text-center { text-align: center !important; }
+
+.resume-forger-studio .text-left { text-align: left !important; }
+
+.resume-forger-studio .truncate {
+  overflow: hidden !important;
+  text-overflow: ellipsis !important;
+  white-space: nowrap !important;
+}
+
+.resume-forger-studio .line-clamp-2 {
+  display: -webkit-box !important;
+  -webkit-line-clamp: 2 !important;
+  -webkit-box-orient: vertical !important;
+  overflow: hidden !important;
+}
+
+.resume-forger-studio .relative { position: relative !important; }
+
+.resume-forger-studio .absolute { position: absolute !important; }
+
+.resume-forger-studio .fixed { position: fixed !important; }
+
+.resume-forger-studio .inset-0 { position: absolute !important; top: 0 !important; left: 0 !important; right: 0 !important; bottom: 0 !important; }
+
+.resume-forger-studio .z-50 { z-index: 50 !important; }
+
+.resume-forger-studio .overflow-hidden { overflow: hidden !important; }
+
+.resume-forger-studio .overflow-y-auto { overflow-y: auto !important; }
+
+.resume-forger-studio .overflow-x-auto { overflow-x: auto !important; }
+
+.resume-forger-studio .cursor-pointer { cursor: pointer !important; }
+
+.resume-forger-studio .pointer-events-none { pointer-events: none !important; }
+
+.resume-forger-studio button, .resume-forger-studio div, .resume-forger-studio input, .resume-forger-studio textarea, .resume-forger-studio select {
+  transition: all var(--transition-fast);
+}
+
+.resume-forger-studio.bg-\[\#0d1117\] { background-color: var(--bg-primary) !important; }
+
+.resume-forger-studio .bg-\[\#0d1117\] { background-color: var(--bg-primary) !important; }
+
+.resume-forger-studio .bg-\[\#161b22\] { background-color: var(--bg-secondary) !important; }
+
+.resume-forger-studio .border-\[\#30363d\] { border-color: var(--border) !important; }
+
+.resume-forger-studio.bg-gray-50 { background-color: var(--bg-secondary) !important; }
+
+.resume-forger-studio .bg-white { background-color: var(--bg-primary) !important; }
+
+.resume-forger-studio .text-white { color: var(--text-primary) !important; }
+
+.resume-forger-studio .text-gray-600 { color: var(--text-secondary) !important; }
+
+.resume-forger-studio .text-gray-500 { color: var(--text-tertiary) !important; }
+
+.resume-forger-studio .text-gray-400 { color: var(--text-secondary) !important; }
+
+.resume-forger-studio .text-gray-300 { color: var(--text-secondary) !important; }
+
+.resume-forger-studio .text-slate-300 { color: var(--text-secondary) !important; }
+
+.resume-forger-studio .text-slate-400 { color: var(--text-secondary) !important; }
+
+.resume-forger-studio .text-slate-500 { color: var(--text-tertiary) !important; }
+
+.resume-forger-studio .bg-blue-500 { background-color: var(--accent) !important; color: var(--accent-text) !important; }
+
+.resume-forger-studio .bg-blue-500\/10, .resume-forger-studio .bg-blue-500\/20, .resume-forger-studio .bg-blue-50 { background-color: var(--accent-muted) !important; }
+
+.resume-forger-studio .text-blue-400, .resume-forger-studio .text-blue-600 { color: var(--accent) !important; }
+
+.resume-forger-studio .border-blue-500 { border-color: var(--accent) !important; }
+
+.resume-forger-studio .bg-green-500\/10, .resume-forger-studio .bg-green-500\/20, .resume-forger-studio .bg-green-100, .resume-forger-studio .bg-green-50 { background-color: var(--success-muted) !important; }
+
+.resume-forger-studio .text-green-400, .resume-forger-studio .text-green-700 { color: var(--success) !important; }
+
+.resume-forger-studio .border-green-500\/30 { border-color: var(--success) !important; }
+
+.resume-forger-studio .bg-red-500\/10, .resume-forger-studio .bg-red-500\/20, .resume-forger-studio .bg-red-50 { background-color: var(--error-muted) !important; }
+
+.resume-forger-studio .text-red-400, .resume-forger-studio .text-red-500 { color: var(--error) !important; }
+
+.resume-forger-studio .bg-white\/5 { background-color: var(--hover) !important; }
+
+.resume-forger-studio .bg-white\/10 { background-color: var(--bg-hover) !important; }
+
+.resume-forger-studio .backdrop-blur-sm {
+  backdrop-filter: blur(4px) !important;
+  -webkit-backdrop-filter: blur(4px) !important;
+}
+
+.resume-forger-studio button:hover {
+  filter: brightness(1.1);
+}
+
+.resume-forger-studio input:focus, .resume-forger-studio textarea:focus {
+  border-color: var(--accent) !important;
+  outline: none;
+  box-shadow: 0 0 0 2px var(--accent-muted);
+}
+
+.resume-forger-studio .animate-spin {
+  animation: spin 1s linear infinite;
+}
+
+.resume-forger-studio .bg-slate-900 { background-color: var(--bg-primary) !important; }
+
+.resume-forger-studio .bg-slate-800 { background-color: var(--bg-secondary) !important; }
+
+.resume-forger-studio input[type="text"], .resume-forger-studio select {
+  width: 100%;
+  padding: 0.5rem 0.75rem;
+  border-radius: var(--radius-md);
+  background-color: var(--bg-input);
+  border: 1px solid var(--border);
+  color: var(--text-primary);
+  font-size: 0.875rem;
+}
+
+.resume-forger-studio .block { display: block !important; }
+
+.resume-forger-studio .opacity-50 { opacity: 0.5 !important; }
+
+.resume-forger-studio .w-16 { width: 4rem !important; }
+
+.resume-forger-studio .h-16 { height: 4rem !important; }
+
+.resume-forger-studio .w-24 { width: 6rem !important; }
+
+.resume-forger-studio .h-2 { height: 0.5rem !important; }
+
+.resume-forger-studio .h-24 { height: 6rem !important; }
+
+.resume-forger-studio .rotate-180 { transform: rotate(180deg) !important; }
+
+.resume-forger-studio .mt-8 { margin-top: 2rem !important; }
+
+.resume-forger-studio .mt-auto { margin-top: auto !important; }
+
+.resume-forger-studio .p-1\.5 { padding: 0.375rem !important; }
+
+.resume-forger-studio .pl-6 { padding-left: 1.5rem !important; }
+
+.resume-forger-studio .px-1\.5 { padding-left: 0.375rem !important; padding-right: 0.375rem !important; }
+
+.resume-forger-studio .py-0\.5 { padding-top: 0.125rem !important; padding-bottom: 0.125rem !important; }
+
+.resume-forger-studio .py-1\.5 { padding-top: 0.375rem !important; padding-bottom: 0.375rem !important; }
+
+.resume-forger-studio .py-2\.5 { padding-top: 0.625rem !important; padding-bottom: 0.625rem !important; }
+
+.resume-forger-studio .resize-none { resize: none !important; }
+
+.resume-forger-studio .capitalize { text-transform: capitalize !important; }
+
+.resume-forger-studio .italic { font-style: italic !important; }
+
+.resume-forger-studio .rounded-md { border-radius: var(--radius-md) !important; }
+
+.resume-forger-studio .border-white\/20 { border-color: rgba(255, 255, 255, 0.2) !important; }
+
+.resume-forger-studio .border-white\/10 { border-color: rgba(255, 255, 255, 0.1) !important; }
+
+.resume-forger-studio .border-blue-200 { border-color: var(--accent-muted) !important; }
+
+.resume-forger-studio .border-blue-500\/30 { border-color: rgba(59, 130, 246, 0.3) !important; }
+
+.resume-forger-studio .shadow-sm { box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05) !important; }
+
+.resume-forger-studio .shadow-lg { box-shadow: var(--shadow-lg) !important; }
+
+.resume-forger-studio .shadow-2xl { box-shadow: var(--shadow-xl) !important; }
+
+.resume-forger-studio .shadow-black\/50 { box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5) !important; }
+
+.resume-forger-studio .bg-blue-100 { background-color: var(--accent-muted) !important; }
+
+.resume-forger-studio .font-extrabold { font-weight: 800 !important; }
+
+.resume-forger-studio .text-\[10px\] { font-size: 0.625rem !important; }
+
+.resume-forger-studio .transition-all {
+  transition-property: all !important;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1) !important;
+  transition-duration: 150ms !important;
+}
+
+.resume-forger-studio .transition-colors {
+  transition-property: color, background-color, border-color, text-decoration-color, fill, stroke !important;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1) !important;
+  transition-duration: 150ms !important;
+}
+
+.resume-forger-studio .transition-transform {
+  transition-property: transform !important;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1) !important;
+  transition-duration: 150ms !important;
+}
+
+.resume-forger-studio .duration-300 {
+  transition-duration: 300ms !important;
+}
+
+.resume-forger-studio ::placeholder { color: var(--text-tertiary) !important; opacity: 1 !important; }
+
+
+
+/* ═══════════════════════════════════════════════════════════
+   AWMS Resume Forger Studio - Mapped Utility Classes
+   ═══════════════════════════════════════════════════════════ */
+
+/* Display & Visibility */
+.resume-forger-studio .flex-shrink-0 { flex-shrink: 0 !important; }
+.resume-forger-studio .cursor-grab { cursor: grab !important; }
+.resume-forger-studio .active\:cursor-grabbing:active { cursor: grabbing !important; }
+.resume-forger-studio .active\:scale-\[0\.98\]:active { transform: scale(0.98) !important; }
+.resume-forger-studio .scale-\[1\.01\] { transform: scale(1.01) !important; }
+.resume-forger-studio .hover\:scale-\[1\.02\]:hover { transform: scale(1.02) !important; }
+.resume-forger-studio .hover\:scale-100:hover { transform: scale(1) !important; }
+.resume-forger-studio .group-hover\:scale-110 { transition: transform 0.2s ease !important; }
+.resume-forger-studio .group:hover .group-hover\:scale-110 { transform: scale(1.1) !important; }
+
+/* Backdrop & Blurs */
+.resume-forger-studio .backdrop-blur-md { backdrop-filter: blur(8px) !important; -webkit-backdrop-filter: blur(8px) !important; }
+.resume-forger-studio .backdrop-blur-xl { backdrop-filter: blur(24px) !important; -webkit-backdrop-filter: blur(24px) !important; }
+
+/* Animations */
+.resume-forger-studio .animate-pulse {
+  animation: rf-pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite !important;
+}
+@keyframes rf-pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: .5; }
+}
+
+/* Sizing (Widths & Heights) */
+.resume-forger-studio .w-14 { width: 3.5rem !important; }
+.resume-forger-studio .h-14 { height: 3.5rem !important; }
+.resume-forger-studio .w-2 { width: 0.5rem !important; }
+.resume-forger-studio .h-3 { height: 0.75rem !important; }
+.resume-forger-studio .w-20 { width: 5rem !important; }
+.resume-forger-studio .h-20 { height: 5rem !important; }
+.resume-forger-studio .w-56 { width: 14rem !important; }
+.resume-forger-studio .w-64 { width: 16rem !important; }
+.resume-forger-studio .w-\[420px\] { width: 420px !important; }
+.resume-forger-studio .w-fit { width: fit-content !important; }
+.resume-forger-studio .z-\[100\] { z-index: 100 !important; }
+
+/* Max Constraints */
+.resume-forger-studio .max-h-96 { max-height: 24rem !important; }
+.resume-forger-studio .max-h-\[90vh\] { max-height: 90vh !important; }
+.resume-forger-studio .max-w-2xl { max-width: 42rem !important; }
+.resume-forger-studio .max-w-\[250px\] { max-width: 250px !important; }
+.resume-forger-studio .max-w-md { max-width: 28rem !important; }
+
+/* Margins & Paddings */
+.resume-forger-studio .mb-1\.5 { margin-bottom: 0.375rem !important; }
+.resume-forger-studio .ml-2 { margin-left: 0.5rem !important; }
+.resume-forger-studio .bottom-6 { bottom: 1.5rem !important; }
+.resume-forger-studio .right-0 { right: 0 !important; }
+.resume-forger-studio .right-6 { right: 1.5rem !important; }
+.resume-forger-studio .p-5 { padding: 1.25rem !important; }
+.resume-forger-studio .p-8 { padding: 2rem !important; }
+.resume-forger-studio .pl-10 { padding-left: 2.5rem !important; }
+.resume-forger-studio .pl-12 { padding-left: 3rem !important; }
+.resume-forger-studio .pt-4 { padding-top: 1rem !important; }
+.resume-forger-studio .pt-8 { padding-top: 2rem !important; }
+.resume-forger-studio .px-5 { padding-left: 1.25rem !important; padding-right: 1.25rem !important; }
+.resume-forger-studio .px-8 { padding-left: 2rem !important; padding-right: 2rem !important; }
+.resume-forger-studio .py-8 { padding-top: 2rem !important; padding-bottom: 2rem !important; }
+.resume-forger-studio .py-12 { padding-top: 3rem !important; padding-bottom: 3rem !important; }
+.resume-forger-studio .py-20 { padding-top: 5rem !important; padding-bottom: 5rem !important; }
+
+/* Backgrounds - Slate & Theme Mappings */
+.resume-forger-studio .bg-slate-50,
+.resume-forger-studio .bg-slate-100 { background-color: var(--bg-secondary) !important; }
+.resume-forger-studio .bg-slate-100\/50 { background-color: rgba(128, 128, 128, 0.05) !important; }
+.resume-forger-studio .bg-slate-200 { background-color: var(--bg-tertiary) !important; }
+.resume-forger-studio .bg-slate-700 { background-color: var(--bg-hover) !important; }
+.resume-forger-studio .bg-slate-800\/50 { background-color: rgba(30, 41, 59, 0.5) !important; }
+.resume-forger-studio .bg-slate-800\/80 { background-color: rgba(30, 41, 59, 0.8) !important; }
+.resume-forger-studio .bg-slate-900\/40 { background-color: rgba(15, 23, 42, 0.4) !important; }
+.resume-forger-studio .bg-slate-900\/50 { background-color: rgba(15, 23, 42, 0.5) !important; }
+.resume-forger-studio .bg-slate-900\/95 { background-color: rgba(15, 23, 42, 0.95) !important; }
+.resume-forger-studio .bg-slate-950 { background-color: #020617 !important; }
+
+.resume-forger-studio .bg-white\/80 { background-color: rgba(255, 255, 255, 0.8) !important; }
+.resume-forger-studio .bg-white\/95 { background-color: rgba(255, 255, 255, 0.95) !important; }
+.resume-forger-studio .bg-black\/20 { background-color: rgba(0, 0, 0, 0.2) !important; }
+.resume-forger-studio .bg-opacity-50 { background-opacity: 0.5 !important; }
+.resume-forger-studio .bg-opacity-75 { background-opacity: 0.75 !important; }
+.resume-forger-studio .bg-\[\#161b22\]\/80 { background-color: rgba(22, 27, 34, 0.8) !important; }
+
+/* Backgrounds - Accent Colors */
+.resume-forger-studio .bg-amber-50,
+.resume-forger-studio .bg-amber-100 { background-color: var(--warning-muted) !important; }
+.resume-forger-studio .bg-amber-500\/10,
+.resume-forger-studio .bg-amber-500\/20 { background-color: var(--warning-muted) !important; }
+
+.resume-forger-studio .bg-yellow-50 { background-color: var(--warning-muted) !important; }
+.resume-forger-studio .bg-yellow-500\/10,
+.resume-forger-studio .bg-yellow-500\/20 { background-color: var(--warning-muted) !important; }
+
+.resume-forger-studio .bg-cyan-50 { background-color: var(--accent-muted) !important; }
+.resume-forger-studio .bg-cyan-500\/5,
+.resume-forger-studio .bg-cyan-500\/20 { background-color: var(--accent-muted) !important; }
+
+.resume-forger-studio .bg-pink-50 { background-color: var(--error-muted) !important; }
+.resume-forger-studio .bg-pink-500\/10 { background-color: var(--error-muted) !important; }
+
+.resume-forger-studio .bg-purple-50 { background-color: var(--accent-muted) !important; }
+.resume-forger-studio .bg-purple-500\/20 { background-color: var(--accent-muted) !important; }
+
+.resume-forger-studio .bg-green-400 { background-color: var(--success) !important; }
+.resume-forger-studio .bg-red-400 { background-color: var(--error) !important; }
+.resume-forger-studio .bg-yellow-400 { background-color: var(--warning) !important; }
+.resume-forger-studio .bg-gradient-to-r { background-image: linear-gradient(to right, var(--tw-gradient-stops)) !important; }
+
+/* Borders - Slate & Theme Mappings */
+.resume-forger-studio .border-slate-100 { border-color: var(--border-subtle) !important; }
+.resume-forger-studio .border-slate-200 { border-color: var(--border) !important; }
+.resume-forger-studio .border-slate-200\/50 { border-color: rgba(128, 128, 128, 0.15) !important; }
+.resume-forger-studio .border-slate-300 { border-color: var(--border) !important; }
+.resume-forger-studio .border-slate-700 { border-color: var(--border) !important; }
+.resume-forger-studio .border-slate-700\/50 { border-color: rgba(128, 128, 128, 0.2) !important; }
+.resume-forger-studio .border-slate-800 { border-color: var(--border-subtle) !important; }
+.resume-forger-studio .border-white\/5 { border-color: rgba(255, 255, 255, 0.05) !important; }
+.resume-forger-studio .border-b-2 { border-bottom-width: 2px !important; }
+.resume-forger-studio .border-l-2 { border-left-width: 2px !important; }
+
+/* Borders - Accents */
+.resume-forger-studio .border-blue-100 { border-color: var(--accent-muted) !important; }
+.resume-forger-studio .border-blue-500\/20 { border-color: rgba(59, 130, 246, 0.2) !important; }
+.resume-forger-studio .border-amber-200,
+.resume-forger-studio .border-amber-500\/20 { border-color: var(--warning-muted) !important; }
+.resume-forger-studio .border-yellow-100,
+.resume-forger-studio .border-yellow-500\/30 { border-color: var(--warning-muted) !important; }
+.resume-forger-studio .border-cyan-100,
+.resume-forger-studio .border-cyan-500\/20,
+.resume-forger-studio .border-cyan-500 { border-color: var(--accent) !important; }
+.resume-forger-studio .border-green-100,
+.resume-forger-studio .border-green-500\/20 { border-color: var(--success-muted) !important; }
+.resume-forger-studio .border-pink-100,
+.resume-forger-studio .border-pink-500\/20 { border-color: var(--error-muted) !important; }
+.resume-forger-studio .border-purple-100,
+.resume-forger-studio .border-purple-500\/20 { border-color: var(--accent-muted) !important; }
+.resume-forger-studio .border-red-100,
+.resume-forger-studio .border-red-200,
+.resume-forger-studio .border-red-500\/20,
+.resume-forger-studio .border-red-500\/30 { border-color: var(--error) !important; }
+
+/* Typography, Font styles, and Alignments */
+.resume-forger-studio .font-black { font-weight: 900 !important; }
+.resume-forger-studio .font-mono { font-family: var(--font-mono), monospace !important; }
+.resume-forger-studio .leading-relaxed { line-height: 1.625 !important; }
+.resume-forger-studio .leading-tight { line-height: 1.25 !important; }
+.resume-forger-studio .line-clamp-1 { display: -webkit-box !important; -webkit-line-clamp: 1 !important; -webkit-box-orient: vertical !important; overflow: hidden !important; }
+.resume-forger-studio .line-clamp-3 { display: -webkit-box !important; -webkit-line-clamp: 3 !important; -webkit-box-orient: vertical !important; overflow: hidden !important; }
+.resume-forger-studio .uppercase { text-transform: uppercase !important; }
+.resume-forger-studio .tracking-tight { letter-spacing: -0.025em !important; }
+.resume-forger-studio .tracking-wider { letter-spacing: 0.05em !important; }
+
+/* Text Colors - Slate & Theme Mappings */
+.resume-forger-studio .text-slate-200 { color: var(--text-primary) !important; }
+.resume-forger-studio .text-slate-600 { color: var(--text-secondary) !important; }
+.resume-forger-studio .text-slate-700 { color: var(--text-secondary) !important; }
+.resume-forger-studio .text-slate-800 { color: var(--text-secondary) !important; }
+.resume-forger-studio .text-slate-900 { color: var(--text-primary) !important; }
+.resume-forger-studio .text-\[\#7d8590\] { color: var(--text-tertiary) !important; }
+.resume-forger-studio .text-\[\#c9d1d9\] { color: var(--text-primary) !important; }
+
+/* Text Colors - Accents */
+.resume-forger-studio .text-amber-300,
+.resume-forger-studio .text-amber-400,
+.resume-forger-studio .text-amber-500,
+.resume-forger-studio .text-amber-700 { color: var(--warning) !important; }
+
+.resume-forger-studio .text-yellow-300,
+.resume-forger-studio .text-yellow-500,
+.resume-forger-studio .text-yellow-700\/60 { color: var(--warning) !important; }
+
+.resume-forger-studio .text-cyan-300,
+.resume-forger-studio .text-cyan-400,
+.resume-forger-studio .text-cyan-500,
+.resume-forger-studio .text-cyan-700 { color: var(--accent) !important; }
+
+.resume-forger-studio .text-green-300,
+.resume-forger-studio .text-green-500,
+.resume-forger-studio .text-green-700\/60 { color: var(--success) !important; }
+
+.resume-forger-studio .text-pink-300,
+.resume-forger-studio .text-pink-600 { color: var(--error) !important; }
+
+.resume-forger-studio .text-purple-300,
+.resume-forger-studio .text-purple-600 { color: var(--accent) !important; }
+
+.resume-forger-studio .text-red-300,
+.resume-forger-studio .text-red-600,
+.resume-forger-studio .text-red-700,
+.resume-forger-studio .text-red-700\/60 { color: var(--error) !important; }
+.resume-forger-studio .text-black { color: #000000 !important; }
+
+.resume-forger-studio .text-\[9px\] { font-size: 0.5625rem !important; }
+
+/* Gradients */
+.resume-forger-studio .from-blue-500\/20 { --tw-gradient-from: rgba(59, 130, 246, 0.2) !important; }
+.resume-forger-studio .from-purple-50 { --tw-gradient-from: var(--bg-secondary) !important; }
+.resume-forger-studio .from-purple-500\/10 { --tw-gradient-from: rgba(168, 85, 247, 0.1) !important; }
+.resume-forger-studio .from-purple-500\/20 { --tw-gradient-from: rgba(168, 85, 247, 0.2) !important; }
+
+.resume-forger-studio .to-blue-50 { --tw-gradient-to: var(--bg-tertiary) !important; }
+.resume-forger-studio .to-blue-500\/10 { --tw-gradient-to: rgba(59, 130, 246, 0.1) !important; }
+.resume-forger-studio .to-blue-500\/20 { --tw-gradient-to: rgba(59, 130, 246, 0.2) !important; }
+.resume-forger-studio .to-purple-500\/20 { --tw-gradient-to: rgba(168, 85, 247, 0.2) !important; }
+
+/* Shadows */
+.resume-forger-studio .shadow-inner { box-shadow: inset 0 2px 4px 0 rgba(0, 0, 0, 0.06) !important; }
+.resume-forger-studio .shadow-md { box-shadow: var(--shadow-md) !important; }
+.resume-forger-studio .shadow-xl { box-shadow: var(--shadow-xl) !important; }
+.resume-forger-studio .shadow-blue-500\/20 { box-shadow: 0 10px 15px -3px rgba(59, 130, 246, 0.2) !important; }
+.resume-forger-studio .shadow-blue-500\/30 { box-shadow: 0 10px 15px -3px rgba(59, 130, 246, 0.3) !important; }
+.resume-forger-studio .shadow-purple-500\/5 { box-shadow: 0 10px 15px -3px rgba(168, 85, 247, 0.05) !important; }
+.resume-forger-studio .shadow-slate-200\/50 { box-shadow: 0 10px 15px -3px rgba(128, 128, 128, 0.05) !important; }
+
+/* Interactive Hover States */
+.resume-forger-studio .hover\:bg-\[\#21262d\]:hover { background-color: var(--bg-hover) !important; }
+.resume-forger-studio .hover\:bg-\[\#21262d\]\/90:hover { background-color: var(--bg-hover) !important; }
+.resume-forger-studio .hover\:bg-blue-50\/30:hover { background-color: var(--accent-muted) !important; }
+.resume-forger-studio .hover\:bg-blue-600:hover { background-color: var(--accent) !important; filter: brightness(0.95); }
+.resume-forger-studio .hover\:bg-red-100:hover { background-color: var(--error-muted) !important; }
+.resume-forger-studio .hover\:bg-red-50:hover { background-color: var(--error-muted) !important; }
+.resume-forger-studio .hover\:bg-red-500\/10:hover { background-color: var(--error-muted) !important; }
+.resume-forger-studio .hover\:bg-red-500\/20:hover { background-color: var(--error-muted) !important; }
+.resume-forger-studio .hover\:bg-slate-100:hover { background-color: var(--bg-hover) !important; }
+.resume-forger-studio .hover\:bg-slate-200:hover { background-color: var(--bg-hover) !important; }
+.resume-forger-studio .hover\:bg-slate-50:hover { background-color: var(--bg-hover) !important; }
+.resume-forger-studio .hover\:bg-slate-500\/5:hover { background-color: rgba(128, 128, 128, 0.05) !important; }
+.resume-forger-studio .hover\:bg-white:hover { background-color: var(--bg-primary) !important; }
+.resume-forger-studio .hover\:bg-white\/10:hover { background-color: var(--hover) !important; }
+.resume-forger-studio .hover\:bg-white\/5:hover { background-color: var(--hover) !important; }
+
+.resume-forger-studio .hover\:border-\[\#8b949e\]:hover { border-color: var(--border) !important; }
+.resume-forger-studio .hover\:border-blue-300:hover { border-color: var(--accent) !important; }
+.resume-forger-studio .hover\:border-blue-500:hover { border-color: var(--accent) !important; }
+.resume-forger-studio .hover\:border-blue-500\/50:hover { border-color: var(--accent) !important; }
+.resume-forger-studio .hover\:border-indigo-400:hover { border-color: var(--accent) !important; }
+.resume-forger-studio .hover\:border-indigo-500\/50:hover { border-color: var(--accent) !important; }
+.resume-forger-studio .hover\:border-slate-300:hover { border-color: var(--border) !important; }
+.resume-forger-studio .hover\:border-slate-600:hover { border-color: var(--border-subtle) !important; }
+.resume-forger-studio .hover\:border-white\/10:hover { border-color: rgba(255, 255, 255, 0.1) !important; }
+.resume-forger-studio .hover\:border-white\/40:hover { border-color: rgba(255, 255, 255, 0.4) !important; }
+
+.resume-forger-studio .hover\:opacity-90:hover { opacity: 0.9 !important; }
+.resume-forger-studio .hover\:shadow-2xl:hover { box-shadow: var(--shadow-xl) !important; }
+.resume-forger-studio .hover\:shadow-blue-500\/40:hover { box-shadow: 0 20px 25px -5px rgba(59, 130, 246, 0.4) !important; }
+.resume-forger-studio .hover\:shadow-blue-500\/50:hover { box-shadow: 0 20px 25px -5px rgba(59, 130, 246, 0.5) !important; }
+.resume-forger-studio .hover\:shadow-lg:hover { box-shadow: var(--shadow-lg) !important; }
+.resume-forger-studio .hover\:shadow-xl:hover { box-shadow: var(--shadow-xl) !important; }
+
+.resume-forger-studio .hover\:text-\[\#c9d1d9\]:hover { color: var(--text-primary) !important; }
+.resume-forger-studio .hover\:text-cyan-400:hover { color: var(--accent) !important; }
+.resume-forger-studio .hover\:text-cyan-600:hover { color: var(--accent) !important; }
+.resume-forger-studio .hover\:text-gray-300:hover { color: var(--text-primary) !important; }
+.resume-forger-studio .hover\:text-red-400:hover { color: var(--error) !important; }
+.resume-forger-studio .hover\:text-red-600:hover { color: var(--error) !important; }
+.resume-forger-studio .hover\:text-slate-900:hover { color: var(--text-primary) !important; }
+.resume-forger-studio .hover\:text-white:hover { color: #ffffff !important; }
+
+/* Group Hover Text & Scale */
+.resume-forger-studio .group:hover .group-hover\:text-slate-900 { color: var(--text-primary) !important; }
+.resume-forger-studio .group:hover .group-hover\:text-white { color: #ffffff !important; }
+
+/* Interactive Focus/Offset rings */
+.resume-forger-studio .focus\:border-blue-500:focus { border-color: var(--accent) !important; }
+.resume-forger-studio .focus\:border-blue-500\/50:focus { border-color: var(--accent) !important; }
+.resume-forger-studio .focus\:outline-none:focus { outline: none !important; }
+.resume-forger-studio .focus\:ring-1:focus { box-shadow: 0 0 0 1px var(--accent) !important; }
+.resume-forger-studio .focus\:ring-2:focus { box-shadow: 0 0 0 2px var(--accent-muted) !important; }
+.resume-forger-studio .focus\:ring-blue-500\/20:focus { box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.2) !important; }
+.resume-forger-studio .focus\:ring-blue-500\/30:focus { box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.3) !important; }
+.resume-forger-studio .ring-2 { box-shadow: 0 0 0 2px var(--accent) !important; }
+.resume-forger-studio .ring-blue-500\/50 { box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.5) !important; }
+
+/* Placeholders */
+.resume-forger-studio ::placeholder { color: var(--text-tertiary) !important; opacity: 1 !important; }
+.resume-forger-studio .placeholder-\[\#7d8590\]::placeholder { color: var(--text-tertiary) !important; }
+.resume-forger-studio .placeholder-slate-400::placeholder { color: var(--text-tertiary) !important; }
+.resume-forger-studio .placeholder-slate-500::placeholder { color: var(--text-tertiary) !important; }
+
+/* Print & Scroll Overrides */
+.resume-forger-studio .scrollbar-hide::-webkit-scrollbar { display: none !important; }
+.resume-forger-studio .scrollbar-hide { -ms-overflow-style: none !important; scrollbar-width: none !important; }
+@media print {
+  .resume-forger-studio .print\:rounded-none { border-radius: 0 !important; }
+  .resume-forger-studio .print\:shadow-none { box-shadow: none !important; }
+}
+
+/* ═══════════════════════════════════════════════════════════
+   PREMIUM GLASSMORPHIC & ACCENT-DRIVEN STYLE REDESIGN
+   ═══════════════════════════════════════════════════════════ */
+
+/* ─── Ambient Glow Backgrounds ────────────────────────────── */
+.resume-forger-studio .rf-ambient-glow {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(140px);
+  pointer-events: none;
+  z-index: 0;
+  opacity: 0.12;
+  transition: all 0.5s ease;
+}
+
+[data-theme="light"] .resume-forger-studio .rf-ambient-glow {
+  opacity: 0.05;
+  filter: blur(100px);
+}
+
+.resume-forger-studio .rf-glow-1 {
+  top: -10%;
+  right: 5%;
+  width: 400px;
+  height: 400px;
+  background: radial-gradient(circle, var(--accent), transparent 70%);
+}
+
+.resume-forger-studio .rf-glow-2 {
+  bottom: -10%;
+  left: 5%;
+  width: 350px;
+  height: 350px;
+  background: radial-gradient(circle, var(--accent-hover, var(--accent)), transparent 70%);
+}
+
+/* ─── Premium Header Title ───────────────────────────────── */
+.resume-forger-studio .rf-header-title {
+  background: linear-gradient(135deg, var(--accent), var(--accent-hover, var(--accent))) !important;
+  -webkit-background-clip: text !important;
+  -webkit-text-fill-color: transparent !important;
+}
+
+/* ─── Logo icon design ──────────────────────────────────── */
+.resume-forger-studio .rf-logo-icon {
+  box-shadow: 0 4px 14px rgba(var(--accent-rgb), 0.35) !important;
+  border: 1px solid rgba(var(--accent-rgb), 0.2) !important;
+}
+
+/* ─── Dynamic Sidebar Buttons ────────────────────────────── */
+.resume-forger-studio .rf-sidebar-btn {
+  border: 1px solid transparent !important;
+  color: var(--text-secondary) !important;
+  margin-bottom: 2px !important;
+}
+
+.resume-forger-studio .rf-sidebar-btn:hover {
+  background-color: var(--bg-hover) !important;
+  color: var(--text-primary) !important;
+  transform: translateX(4px);
+}
+
+.resume-forger-studio .rf-sidebar-btn--active {
+  background: linear-gradient(135deg, rgba(var(--accent-rgb), 0.15), rgba(var(--accent-rgb), 0.05)) !important;
+  border: 1px solid rgba(var(--accent-rgb), 0.2) !important;
+  color: var(--accent) !important;
+  font-weight: 700 !important;
+  box-shadow: 0 4px 12px rgba(var(--accent-rgb), 0.05) !important;
+  border-left: 4px solid var(--accent) !important;
+  border-top-left-radius: 4px !important;
+  border-bottom-left-radius: 4px !important;
+}
+
+.resume-forger-studio .rf-sidebar-btn--active .rf-sidebar-icon {
+  color: var(--accent) !important;
+}
+
+.resume-forger-studio .rf-sidebar-btn--highlight {
+  background: linear-gradient(135deg, var(--accent), var(--accent-hover, var(--accent))) !important;
+  color: var(--accent-text, #ffffff) !important;
+  border: none !important;
+  font-weight: 700 !important;
+  box-shadow: 0 4px 14px rgba(var(--accent-rgb), 0.35) !important;
+}
+
+.resume-forger-studio .rf-sidebar-btn--highlight:hover {
+  filter: brightness(1.1) !important;
+  transform: translateY(-1px) !important;
+}
+
+.resume-forger-studio .rf-new-badge {
+  color: var(--accent) !important;
+  background-color: rgba(var(--accent-rgb), 0.15) !important;
+  border: 1px solid rgba(var(--accent-rgb), 0.1) !important;
+}
+
+.resume-forger-studio .rf-clear-btn {
+  color: var(--error) !important;
+  background-color: var(--error-muted) !important;
+  border: 1px solid rgba(239, 68, 68, 0.15) !important;
+}
+
+.resume-forger-studio .rf-clear-btn:hover {
+  background-color: rgba(239, 68, 68, 0.25) !important;
+  border-color: rgba(239, 68, 68, 0.3) !important;
+}
+
+/* ─── Premium Cards ─────────────────────────────────────── */
+.resume-forger-studio .rf-card {
+  background-color: var(--bg-elevated) !important;
+  border: 1px solid var(--border-subtle) !important;
+  box-shadow: var(--shadow-md) !important;
+}
+
+[data-theme="light"] .resume-forger-studio .rf-card {
+  background-color: var(--bg-primary) !important;
+  border: 1px solid var(--border) !important;
+  box-shadow: var(--shadow-sm) !important;
+}
+
+.resume-forger-studio .rf-card:hover {
+  border-color: rgba(var(--accent-rgb), 0.4) !important;
+  box-shadow: var(--shadow-lg), 0 0 0 1px rgba(var(--accent-rgb), 0.1) !important;
+}
+
+/* ─── Premium Form Inputs ────────────────────────────────── */
+.resume-forger-studio .rf-input {
+  width: 100% !important;
+  padding: 0.75rem 1rem !important;
+  border-radius: var(--border-radius, 12px) !important;
+  transition: all var(--transition-fast) !important;
+  outline: none !important;
+  background-color: var(--bg-input) !important;
+  border: 1px solid var(--border) !important;
+  color: var(--text-primary) !important;
+}
+
+.resume-forger-studio .rf-input::placeholder {
+  color: var(--text-tertiary) !important;
+  opacity: 0.7 !important;
+}
+
+.resume-forger-studio .rf-input:focus {
+  border-color: var(--accent) !important;
+  box-shadow: 0 0 0 3px rgba(var(--accent-rgb), 0.2) !important;
+  background-color: var(--bg-primary) !important;
+}
+
+/* ─── Premium Buttons ───────────────────────────────────── */
+.resume-forger-studio .rf-btn {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  padding: 0.75rem 1.5rem !important;
+  border-radius: var(--border-radius, 12px) !important;
+  font-weight: 700 !important;
+  transition: all var(--transition-fast) !important;
+  cursor: pointer !important;
+}
+
+.resume-forger-studio .rf-btn-primary {
+  background: linear-gradient(135deg, var(--accent), var(--accent-hover, var(--accent))) !important;
+  color: var(--accent-text, #ffffff) !important;
+  box-shadow: 0 4px 14px rgba(var(--accent-rgb), 0.25) !important;
+  border: none !important;
+}
+
+.resume-forger-studio .rf-btn-primary:hover:not(:disabled) {
+  filter: brightness(1.1) !important;
+  box-shadow: 0 6px 20px rgba(var(--accent-rgb), 0.35) !important;
+  transform: translateY(-1.5px) !important;
+}
+
+.resume-forger-studio .rf-btn-secondary {
+  background: var(--bg-hover) !important;
+  color: var(--text-primary) !important;
+  border: 1px solid var(--border) !important;
+}
+
+.resume-forger-studio .rf-btn-secondary:hover:not(:disabled) {
+  background: var(--bg-active) !important;
+  border-color: rgba(var(--accent-rgb), 0.4) !important;
+}
+
+/* ─── Preview empty state & dashed lines ────────────────── */
+.resume-forger-studio .border-dashed {
+  border-style: dashed !important;
+  border-color: rgba(var(--accent-rgb), 0.25) !important;
+  background-color: rgba(var(--accent-rgb), 0.02) !important;
+  transition: all 0.3s ease !important;
+}
+
+.resume-forger-studio .border-dashed:hover {
+  border-color: var(--accent) !important;
+  background-color: rgba(var(--accent-rgb), 0.04) !important;
+  box-shadow: inset 0 0 15px rgba(var(--accent-rgb), 0.05) !important;
+}
+
+/* SmartCard Custom Layout & Overlays */
+.resume-forger-studio .rf-card-drag-handle {
+  position: absolute !important;
+  left: 8px !important;
+  top: 50% !important;
+  transform: translateY(-50%) !important;
+  opacity: 0 !important;
+  transition: opacity 0.2s ease !important;
+  z-index: 10 !important;
+}
+
+.resume-forger-studio .rf-card:hover .rf-card-drag-handle {
+  opacity: 1 !important;
+}
+
+.resume-forger-studio .rf-card-actions {
+  position: absolute !important;
+  right: 12px !important;
+  top: 12px !important;
+  display: flex !important;
+  align-items: center !important;
+  gap: 6px !important;
+  opacity: 0 !important;
+  transition: opacity 0.2s ease !important;
+  z-index: 10 !important;
+}
+
+.resume-forger-studio .rf-card:hover .rf-card-actions {
+  opacity: 1 !important;
+}
+
+.resume-forger-studio .rf-card-content {
+  transition: padding 0.2s ease !important;
+  padding-right: 48px !important;
+}
+
+.resume-forger-studio .rf-card-content--with-handle {
+  padding-left: 28px !important;
+}
+
+/* Dropdown Menu & Select Box styling */
+.resume-forger-studio .rf-dropdown-menu {
+  position: absolute !important;
+  left: 0 !important;
+  right: auto !important;
+  top: 100% !important;
+  margin-top: 8px !important;
+  width: 240px !important;
+  background-color: var(--bg-elevated, #1a1a1a) !important;
+  border: 1px solid var(--border-subtle, #333333) !important;
+  border-radius: 12px !important;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4) !important;
+  z-index: 1000 !important;
+  overflow: hidden !important;
+}
+
+.resume-forger-studio .rf-dropdown-item {
+  width: 100% !important;
+  padding: 10px 16px !important;
+  text-align: left !important;
+  background: transparent !important;
+  border: none !important;
+  cursor: pointer !important;
+  display: block !important;
+  transition: background-color 0.2s ease, colors 0.2s ease !important;
+}
+
+.resume-forger-studio .rf-dropdown-item:hover {
+  background-color: var(--bg-hover, rgba(255, 255, 255, 0.05)) !important;
+}
+
+.resume-forger-studio .rf-dropdown-item--active {
+  background-color: rgba(var(--accent-rgb), 0.15) !important;
+  border-left: 3px solid var(--accent) !important;
+}

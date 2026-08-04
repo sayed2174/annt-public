@@ -1,0 +1,60 @@
+[
+    {"id": "mistral-large-latest", "name": "Mistral Large", "provider": "Mistral", "description": "Most powerful Mistral model", "max_tokens": 128000, "is_default": true, "is_active": true},
+    {"id": "mistral-medium-latest", "name": "Mistral Medium", "provider": "Mistral", "description": "High reasoning capability", "max_tokens": 64000, "is_default": true, "is_active": true},
+    {"id": "mistral-small-latest", "name": "Mistral Small", "provider": "Mistral", "description": "Balanced performance", "max_tokens": 32000, "is_default": true, "is_active": true},
+	{"id": "minimax-m2.5:cloud", "name": "MiniMax M2.5", "provider": "Ollama", "description": "Long context processing (1M tokens)", "max_tokens": 1000000, "is_default": true, "is_active": true},
+	{
+    "id": "nvidia/nemotron-3-super-120b-a12b:free",
+    "name": "Nemotron 2 S OR",
+    "provider": "OpenRouter",
+    "description": "High-performance reasoning & coding model",
+    "max_tokens": 128000,
+    "is_default": false,
+    "is_active": true
+  },
+  {
+    "id": "google/gemma-4-31b-it:free",
+    "name": "Gemma 31b OR",
+    "provider": "OpenRouter",
+    "description": "Long-context conversational AI",
+    "max_tokens": 200000,
+    "is_default": false,
+    "is_active": true
+  },
+  {
+    "id": "poolside/laguna-m.1:free",
+    "name": "Laguna m.1 OR",
+    "provider": "OpenRouter",
+    "description": "Ultra large-scale long-context model",
+    "max_tokens": 1000000,
+    "is_default": false,
+    "is_active": true
+  },
+  {
+    "id": "gemma4:31b-cloud",
+    "name": "Gemma 4 (31B)",
+    "provider": "Ollama",
+    "description": "Lightweight efficient LLM",
+    "max_tokens": 65536,
+    "is_default": false,
+    "is_active": true
+  },
+  {
+    "id": "gpt-oss:120b-cloud",
+    "name": "GPT OSS (120B)",
+    "provider": "Ollama",
+    "description": "Open-source large language model",
+    "max_tokens": 128000,
+    "is_default": false,
+    "is_active": true
+  },
+  {
+    "id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "name": "Nemotron 3 Ultra OR",
+    "provider": "OpenRouter",
+    "description": "Next generation nemo 3ultra model",
+    "max_tokens": 128000,
+    "is_default": false,
+    "is_active": true
+  }
+]
